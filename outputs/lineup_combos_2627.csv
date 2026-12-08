@@ -1,0 +1,15 @@
+round,opp,era,lb,rb,cbs,pivot,mu_xg,op_xg,xgd,mu_g,op_g,pts
+1,Hull City,Carrick_2627,Luke Shaw,Noussair Mazraoui,Heaven+Maguire,Santos+Tielemans,1.82,1.01,0.81,0,2,0
+2,Ipswich Town,Carrick_2627,Luke Shaw,Diogo Dalot,Maguire+Martínez,Mainoo+Tielemans,5.1499999999999995,2.06,3.0899999999999994,5,2,3
+3,Everton,Carrick_2627,Luke Shaw,Diogo Dalot,Maguire+Martínez,Mainoo+Tielemans,0.69,1.01,-0.32,2,2,1
+4,Manchester City,Carrick_2627,Patrick Dorgu,Diogo Dalot,Maguire+Martínez,Mainoo+Tielemans,1.01,1.1,-0.09,0,1,0
+5,Fulham,Carrick_2627,Luke Shaw,Diogo Dalot,Maguire+Martínez,Mainoo+Tielemans,1.6000000000000003,1.62,-0.0199999999999997,1,1,1
+6,Tottenham Hotspur,Carrick_2627,Luke Shaw,Leny Yoro,Maguire+Martínez,Mainoo+Tielemans,0.8,1.62,-0.8200000000000001,1,1,1
+7,Leeds United,Carrick_2627,Diogo Dalot,Leny Yoro,Maguire+Martínez,Baleba+Santos,0.93,1.41,-0.4799999999999998,1,1,1
+8,AFC Bournemouth,Carrick_2627,Diogo Dalot,Leny Yoro,Heaven+Maguire,Baleba+Santos,1.1800000000000002,2.15,-0.9699999999999998,0,3,0
+9,Chelsea,Carrick_2627,Diogo Dalot,Leny Yoro,Maguire+Martínez,Baleba+Santos,1.24,3.01,-1.7699999999999998,0,2,0
+10,Aston Villa,Carrick_2627,Diogo Dalot,Noussair Mazraoui,Maguire+Yoro,Mainoo+Tielemans,3.55,2.88,0.6699999999999999,4,4,1
+11,Liverpool,Pochettino_2627,Lisandro Martínez,Diogo Dalot,Ligt+Yoro,Mainoo+Tielemans,0.64,4.35,-3.709999999999999,0,4,0
+12,Brentford,Pochettino_2627,Lisandro Martínez,Diogo Dalot,Maguire+Yoro,Mainoo+Tielemans,2.45,2.43,0.02,0,4,0
+13,Newcastle United,Pochettino_2627,Luke Shaw,Leny Yoro,Ligt+Martínez,Mainoo+Tielemans,1.42,1.97,-0.55,1,2,0
+14,Coventry City,Pochettino_2627,Luke Shaw,Diogo Dalot,Maguire+Yoro,Santos+Tielemans,2.22,1.18,1.0400000000000005,3,1,3

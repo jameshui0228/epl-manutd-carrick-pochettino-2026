@@ -1,0 +1,5 @@
+scenario,mu_att_xg,mu_def_xga,final_pts_mean,final_pts_p10,final_pts_p50,final_pts_p90,median_rank,p_relegated_18_20,p_bottom_half_11_17,p_top10_1_10,p_europe_1_7
+A_StatusQuo_GW1_14_Rate,1.68,1.84,41.8,34.0,42.0,50.0,16,33.69,60.25,6.06,0.97
+B_Poch_11v11_Stabilized,1.9,1.72,46.5,38.0,46.0,55.0,14,13.13,66.2,20.67,5.48
+C_Poch_Plus_Jan_LB_DM_Fix,1.95,1.42,51.5,43.0,51.0,60.0,11,3.04,49.2,47.76,20.92
+D_Injury_Cascade_NoFix,1.55,2.05,37.3,29.0,37.0,45.0,18,61.36,37.56,1.08,0.1

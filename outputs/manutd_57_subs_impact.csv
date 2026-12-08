@@ -1,0 +1,177 @@
+comp,era,date,opp,sub_min,is_injury_sub,subs,pre_mu_sh,pre_mu_box,pre_op_sh,post_mu_sh,post_mu_box,post_op_sh,delta_mu_sh,delta_mu_box,delta_op_sh,post_g_mu,post_g_op
+EPL_2526,Amorim_2526,2025-08-17,Arsenal,55,False,Amad Diallo replaces Diogo Dalot.,2,2,2,2,2,2,0,0,0,0,0
+EPL_2526,Amorim_2526,2025-08-17,Arsenal,65,False,Manuel Ugarte replaces Casemiro. | Benjamin Sesko replaces Mason Mount.,0,0,2,5,4,0,5,4,-2,0,0
+EPL_2526,Amorim_2526,2025-08-17,Arsenal,80,False,Harry Maguire replaces Luke Shaw.,5,4,0,6,5,2,1,1,2,0,0
+EPL_2526,Amorim_2526,2025-08-24,Fulham,52,False,Diogo Dalot replaces Amad Diallo.,1,1,3,2,1,2,1,0,-1,1,0
+EPL_2526,Amorim_2526,2025-08-24,Fulham,53,False,Benjamin Sesko replaces Casemiro.,1,1,3,2,1,2,1,0,-1,1,0
+EPL_2526,Amorim_2526,2025-08-24,Fulham,69,False,Manuel Ugarte replaces Mason Mount.,2,1,2,1,1,1,-1,0,-1,0,1
+EPL_2526,Amorim_2526,2025-08-24,Fulham,87,False,Ayden Heaven replaces Leny Yoro. | Harry Maguire replaces Luke Shaw.,1,1,1,1,1,1,0,0,0,0,0
+EPL_2526,Amorim_2526,2025-08-30,Burnley,31,True,Joshua Zirkzee replaces Matheus Cunha because of an injury.,3,2,0,10,8,2,7,6,2,0,0
+EPL_2526,Amorim_2526,2025-08-30,Burnley,45,False,Kobbie Mainoo replaces Mason Mount.,2,1,1,8,7,3,6,6,2,1,1
+EPL_2526,Amorim_2526,2025-08-30,Burnley,72,False,Benjamin Sesko replaces Casemiro.,4,2,2,5,3,0,1,1,-2,0,0
+EPL_2526,Amorim_2526,2025-08-30,Burnley,85,False,Noussair Mazraoui replaces Leny Yoro.,3,1,0,3,3,0,0,2,0,1,0
+EPL_2526,Amorim_2526,2025-09-14,Manchester City,62,False,Kobbie Mainoo replaces Noussair Mazraoui. | Harry Maguire replaces Leny Yoro.,1,1,3,2,1,3,1,0,0,0,1
+EPL_2526,Amorim_2526,2025-09-14,Manchester City,80,False,Casemiro replaces Benjamin Sesko. | Joshua Zirkzee replaces Manuel Ugarte.,2,1,2,7,4,3,5,3,1,0,0
+EPL_2526,Amorim_2526,2025-09-20,Chelsea,45,False,Manuel Ugarte replaces Benjamin Sesko.,2,2,0,0,0,1,-2,-2,1,0,0
+EPL_2526,Amorim_2526,2025-09-20,Chelsea,64,False,Matheus Cunha replaces Noussair Mazraoui.,0,0,1,1,1,0,1,1,-1,0,0
+EPL_2526,Amorim_2526,2025-09-20,Chelsea,69,False,Mason Mount replaces Bryan Mbeumo.,0,0,1,2,1,1,2,1,0,0,1
+EPL_2526,Amorim_2526,2025-09-20,Chelsea,70,False,Leny Yoro replaces Harry Maguire.,0,0,1,2,1,1,2,1,0,0,1
+EPL_2526,Amorim_2526,2025-09-20,Chelsea,87,False,Kobbie Mainoo replaces Bruno Fernandes.,2,1,1,0,0,1,-2,-1,0,0,0
+EPL_2526,Amorim_2526,2025-09-27,Brentford,66,False,Kobbie Mainoo replaces Harry Maguire. | Leny Yoro replaces Manuel Ugarte.,1,0,2,1,0,2,0,0,0,0,0
+EPL_2526,Amorim_2526,2025-09-27,Brentford,81,False,Mason Mount replaces Luke Shaw.,1,0,2,2,2,2,1,2,0,0,1
+EPL_2526,Amorim_2526,2025-09-27,Brentford,85,False,Joshua Zirkzee replaces Patrick Dorgu.,2,1,2,1,1,2,-1,0,0,0,1
+EPL_2526,Amorim_2526,2025-10-04,Sunderland,64,False,Patrick Dorgu replaces Diogo Dalot.,2,2,1,1,0,2,-1,-2,1,0,0
+EPL_2526,Amorim_2526,2025-10-04,Sunderland,65,False,Matheus Cunha replaces Mason Mount.,2,2,1,2,1,2,0,-1,1,0,0
+EPL_2526,Amorim_2526,2025-10-04,Sunderland,77,False,Kobbie Mainoo replaces Bryan Mbeumo.,1,0,2,3,3,2,2,3,0,0,0
+EPL_2526,Amorim_2526,2025-10-04,Sunderland,85,False,Manuel Ugarte replaces Casemiro. | Harry Maguire replaces Leny Yoro.,3,2,1,1,1,1,-2,-1,0,0,0
+EPL_2526,Amorim_2526,2025-10-19,Liverpool,58,True,Manuel Ugarte replaces Casemiro because of an injury.,0,0,2,2,2,4,2,2,2,0,0
+EPL_2526,Amorim_2526,2025-10-19,Liverpool,59,False,Patrick Dorgu replaces Amad Diallo.,0,0,2,2,2,4,2,2,2,0,0
+EPL_2526,Amorim_2526,2025-10-19,Liverpool,61,False,Benjamin Sesko replaces Mason Mount.,0,0,3,2,2,4,2,2,1,0,0
+EPL_2526,Amorim_2526,2025-10-19,Liverpool,85,False,Kobbie Mainoo replaces Bruno Fernandes. | Leny Yoro replaces Luke Shaw.,3,3,4,1,1,2,-2,-2,-2,0,0
+EPL_2526,Amorim_2526,2025-10-25,Brighton & Hove Albion,65,False,Ayden Heaven replaces Luke Shaw.,2,1,1,1,1,4,-1,0,3,0,1
+EPL_2526,Amorim_2526,2025-10-25,Brighton & Hove Albion,70,False,Patrick Dorgu replaces Amad Diallo. | Kobbie Mainoo replaces Casemiro.,2,1,0,2,1,4,0,0,4,0,1
+EPL_2526,Amorim_2526,2025-10-25,Brighton & Hove Albion,81,False,Manuel Ugarte replaces Matheus Cunha.,1,1,4,3,1,5,2,0,1,1,1
+EPL_2526,Amorim_2526,2025-10-25,Brighton & Hove Albion,82,False,Joshua Zirkzee replaces Benjamin Sesko.,1,1,4,3,1,5,2,0,1,1,1
+EPL_2526,Amorim_2526,2025-11-01,Nottingham Forest,68,False,Patrick Dorgu replaces Diogo Dalot.,3,2,2,6,2,0,3,0,-2,1,0
+EPL_2526,Amorim_2526,2025-11-01,Nottingham Forest,77,False,Noussair Mazraoui replaces Leny Yoro.,4,1,2,6,2,4,2,1,2,1,0
+EPL_2526,Amorim_2526,2025-11-08,Tottenham Hotspur,58,False,Benjamin Sesko replaces Noussair Mazraoui.,0,0,2,1,1,0,1,1,-2,0,0
+EPL_2526,Amorim_2526,2025-11-08,Tottenham Hotspur,72,True,Manuel Ugarte replaces Casemiro. | Leny Yoro replaces Harry Maguire because of an injury. | Mason Mount replaces Matheus Cunha.,1,1,0,0,0,2,-1,-1,2,0,1
+EPL_2526,Amorim_2526,2025-11-08,Tottenham Hotspur,80,False,Diogo Dalot replaces Patrick Dorgu.,1,1,0,1,1,5,0,0,5,1,2
+EPL_2526,Amorim_2526,2025-11-24,Everton,45,False,Mason Mount replaces Noussair Mazraoui.,3,2,0,6,3,0,3,1,0,0,0
+EPL_2526,Amorim_2526,2025-11-24,Everton,58,False,Kobbie Mainoo replaces Casemiro. | Diogo Dalot replaces Patrick Dorgu.,8,4,0,5,3,0,-3,-1,0,0,0
+EPL_2526,Amorim_2526,2025-11-30,Crystal Palace,54,False,Noussair Mazraoui replaces Leny Yoro.,3,1,1,2,0,3,-1,-1,2,1,0
+EPL_2526,Amorim_2526,2025-11-30,Crystal Palace,82,False,Lisandro Martínez replaces Luke Shaw.,2,1,1,1,0,2,-1,-1,1,0,0
+EPL_2526,Amorim_2526,2025-11-30,Crystal Palace,90,False,Patrick Dorgu replaces Amad Diallo. | Kobbie Mainoo replaces Bryan Mbeumo.,4,2,0,0,0,2,-4,-2,2,0,0
+EPL_2526,Amorim_2526,2025-12-04,West Ham United,45,False,Leny Yoro replaces Ayden Heaven.,4,3,1,2,1,1,-2,-2,0,1,0
+EPL_2526,Amorim_2526,2025-12-04,West Ham United,68,False,Patrick Dorgu replaces Diogo Dalot.,3,2,1,3,2,4,0,0,3,0,1
+EPL_2526,Amorim_2526,2025-12-04,West Ham United,77,False,Manuel Ugarte replaces Matheus Cunha.,3,2,2,3,3,3,0,1,1,0,1
+EPL_2526,Amorim_2526,2025-12-04,West Ham United,78,False,Mason Mount replaces Joshua Zirkzee.,3,2,2,3,3,3,0,1,1,0,1
+EPL_2526,Amorim_2526,2025-12-04,West Ham United,88,False,Lisandro Martínez replaces Luke Shaw.,3,2,4,2,2,0,-1,0,-4,0,0
+EPL_2526,Amorim_2526,2025-12-08,Wolverhampton Wanderers,69,False,Lisandro Martínez replaces Noussair Mazraoui. | Leny Yoro replaces Ayden Heaven.,5,4,2,3,2,1,-2,-2,-1,1,0
+EPL_2526,Amorim_2526,2025-12-08,Wolverhampton Wanderers,78,False,Kobbie Mainoo replaces Casemiro.,3,2,1,2,2,2,-1,0,1,1,0
+EPL_2526,Amorim_2526,2025-12-08,Wolverhampton Wanderers,84,False,Patrick Dorgu replaces Diogo Dalot.,3,2,1,0,0,2,-3,-2,1,0,0
+EPL_2526,Amorim_2526,2025-12-08,Wolverhampton Wanderers,85,False,Joshua Zirkzee replaces Mason Mount.,3,2,1,0,0,2,-3,-2,1,0,0
+EPL_2526,Amorim_2526,2025-12-15,AFC Bournemouth,61,False,Kobbie Mainoo replaces Casemiro.,0,0,2,4,2,0,4,2,-2,0,0
+EPL_2526,Amorim_2526,2025-12-15,AFC Bournemouth,69,False,Lisandro Martínez replaces Leny Yoro. | Benjamin Sesko replaces Mason Mount.,1,0,0,5,3,2,4,3,2,2,1
+EPL_2526,Amorim_2526,2025-12-15,AFC Bournemouth,90,False,Joshua Zirkzee replaces Bryan Mbeumo. | Patrick Dorgu replaces Luke Shaw.,4,1,2,0,0,3,-4,-1,1,0,0
+EPL_2526,Amorim_2526,2025-12-21,Aston Villa,45,True,Lisandro Martínez replaces Bruno Fernandes because of an injury.,2,1,2,5,2,2,3,1,0,1,1
+EPL_2526,Amorim_2526,2025-12-21,Aston Villa,73,False,Joshua Zirkzee replaces Manuel Ugarte. | Jack Fletcher replaces Benjamin Sesko.,4,2,2,2,0,1,-2,-2,-1,0,0
+EPL_2526,Amorim_2526,2025-12-21,Aston Villa,84,False,Shea Lacey replaces Leny Yoro.,1,0,0,3,0,1,2,0,1,0,0
+EPL_2526,Amorim_2526,2025-12-26,Newcastle United,45,False,Jack Fletcher replaces Mason Mount.,2,2,0,1,1,1,-1,-1,1,0,0
+EPL_2526,Amorim_2526,2025-12-26,Newcastle United,60,False,Joshua Zirkzee replaces Benjamin Sesko.,0,0,1,1,1,7,1,1,6,0,0
+EPL_2526,Amorim_2526,2025-12-26,Newcastle United,61,False,Leny Yoro replaces Casemiro.,1,1,1,1,1,7,0,0,6,0,0
+EPL_2526,Amorim_2526,2025-12-26,Newcastle United,88,False,Tyrell Malacia replaces Luke Shaw. | Tyler Fredricson replaces Lisandro Martínez.,2,1,3,0,0,3,-2,-1,0,0,0
+EPL_2526,Amorim_2526,2025-12-30,Wolverhampton Wanderers,45,False,Jack Fletcher replaces Joshua Zirkzee.,3,3,4,4,4,1,1,1,-3,0,0
+EPL_2526,Amorim_2526,2025-12-30,Wolverhampton Wanderers,75,False,Leny Yoro replaces Ayden Heaven. | Bendito Mantato replaces Manuel Ugarte.,2,0,3,3,2,2,1,2,-1,0,0
+EPL_2526,Amorim_2526,2026-01-04,Leeds United,63,False,Joshua Zirkzee replaces Leny Yoro.,2,1,2,2,2,1,0,1,-1,1,0
+EPL_2526,Fletcher_2526,2026-01-07,Burnley,61,False,Mason Mount replaces Bruno Fernandes. | Leny Yoro replaces Ayden Heaven.,7,5,1,2,2,3,-5,-3,2,0,1
+EPL_2526,Fletcher_2526,2026-01-07,Burnley,74,False,Joshua Zirkzee replaces Matheus Cunha. | Kobbie Mainoo replaces Casemiro.,3,3,3,8,5,1,5,2,-2,0,0
+EPL_2526,Fletcher_2526,2026-01-07,Burnley,84,False,Shea Lacey replaces Manuel Ugarte.,6,6,1,5,1,0,-1,-5,-1,0,0
+EPL_2526,Carrick_2526,2026-01-17,Manchester City,71,False,Matheus Cunha replaces Bryan Mbeumo.,5,5,1,1,1,0,-4,-4,-1,1,0
+EPL_2526,Carrick_2526,2026-01-17,Manchester City,81,False,Manuel Ugarte replaces Casemiro.,2,2,0,1,1,1,-1,-1,1,0,0
+EPL_2526,Carrick_2526,2026-01-17,Manchester City,90,False,Ayden Heaven replaces Luke Shaw. | Mason Mount replaces Bruno Fernandes.,1,1,1,0,0,0,-1,-1,-1,0,0
+EPL_2526,Carrick_2526,2026-01-25,Arsenal,69,False,Matheus Cunha replaces Bryan Mbeumo.,0,0,3,0,0,5,0,0,2,0,1
+EPL_2526,Carrick_2526,2026-01-25,Arsenal,81,True,Benjamin Sesko replaces Patrick Dorgu because of an injury.,0,0,2,2,0,2,2,0,0,1,1
+EPL_2526,Carrick_2526,2026-01-25,Arsenal,88,False,Noussair Mazraoui replaces Amad Diallo.,1,0,3,1,0,0,0,0,-3,0,0
+EPL_2526,Carrick_2526,2026-02-01,Fulham,74,False,Benjamin Sesko replaces Matheus Cunha.,2,1,1,2,2,3,0,1,2,0,1
+EPL_2526,Carrick_2526,2026-02-01,Fulham,75,False,Manuel Ugarte replaces Casemiro.,2,1,1,0,0,3,-2,-1,2,0,1
+EPL_2526,Carrick_2526,2026-02-01,Fulham,86,False,Noussair Mazraoui replaces Diogo Dalot.,4,3,3,1,1,1,-3,-2,-2,1,1
+EPL_2526,Carrick_2526,2026-02-01,Fulham,90,False,Leny Yoro replaces Bryan Mbeumo.,2,2,3,1,1,1,-1,-1,-2,1,1
+EPL_2526,Carrick_2526,2026-02-07,Tottenham Hotspur,75,False,Benjamin Sesko replaces Matheus Cunha.,5,1,0,3,2,0,-2,1,0,1,0
+EPL_2526,Carrick_2526,2026-02-07,Tottenham Hotspur,87,False,Noussair Mazraoui replaces Luke Shaw. | Manuel Ugarte replaces Casemiro. | Joshua Zirkzee replaces Bryan Mbeumo.,3,2,0,3,2,1,0,0,1,0,0
+EPL_2526,Carrick_2526,2026-02-07,Tottenham Hotspur,90,False,Tyler Fletcher replaces Kobbie Mainoo.,3,2,0,3,2,1,0,0,1,0,0
+EPL_2526,Carrick_2526,2026-02-23,Everton,58,False,Benjamin Sesko replaces Amad Diallo.,4,2,2,1,1,3,-3,-1,1,1,0
+EPL_2526,Carrick_2526,2026-02-23,Everton,77,True,Noussair Mazraoui replaces Bryan Mbeumo because of an injury.,1,1,3,0,0,5,-1,-1,2,0,0
+EPL_2526,Carrick_2526,2026-02-23,Everton,90,False,Ayden Heaven replaces Matheus Cunha.,0,0,4,0,0,1,0,0,-3,0,0
+EPL_2526,Carrick_2526,2026-03-01,Crystal Palace,24,True,Noussair Mazraoui replaces Luke Shaw because of an injury.,0,0,1,3,2,0,3,2,-1,0,0
+EPL_2526,Carrick_2526,2026-03-01,Crystal Palace,75,False,Amad Diallo replaces Benjamin Sesko.,4,2,1,2,0,2,-2,-2,1,0,0
+EPL_2526,Carrick_2526,2026-03-01,Crystal Palace,85,False,Ayden Heaven replaces Harry Maguire.,3,1,2,4,2,0,1,1,-2,0,0
+EPL_2526,Carrick_2526,2026-03-01,Crystal Palace,86,False,Joshua Zirkzee replaces Bryan Mbeumo.,3,1,2,4,2,0,1,1,-2,0,0
+EPL_2526,Carrick_2526,2026-03-04,Newcastle United,61,False,Manuel Ugarte replaces Luke Shaw. | Diogo Dalot replaces Casemiro.,0,0,1,3,2,1,3,2,0,0,0
+EPL_2526,Carrick_2526,2026-03-04,Newcastle United,76,False,Amad Diallo replaces Kobbie Mainoo.,2,1,1,4,1,2,2,0,1,0,1
+EPL_2526,Carrick_2526,2026-03-04,Newcastle United,77,False,Joshua Zirkzee replaces Bryan Mbeumo.,3,2,1,4,1,2,1,-1,1,0,1
+EPL_2526,Carrick_2526,2026-03-04,Newcastle United,85,True,Tyrell Malacia replaces Noussair Mazraoui because of an injury.,4,2,1,3,1,1,-1,-1,0,0,1
+EPL_2526,Carrick_2526,2026-03-15,Aston Villa,75,False,Benjamin Sesko replaces Bryan Mbeumo.,2,2,4,2,2,0,0,0,-4,1,0
+EPL_2526,Carrick_2526,2026-03-15,Aston Villa,90,False,Manuel Ugarte replaces Casemiro.,2,2,0,1,1,1,-1,-1,1,0,0
+EPL_2526,Carrick_2526,2026-03-20,AFC Bournemouth,71,False,Benjamin Sesko replaces Bryan Mbeumo.,1,1,1,0,0,6,-1,-1,5,0,1
+EPL_2526,Carrick_2526,2026-03-20,AFC Bournemouth,82,False,Ayden Heaven replaces Matheus Cunha. | Manuel Ugarte replaces Casemiro.,1,0,6,1,0,2,0,0,-4,0,0
+EPL_2526,Carrick_2526,2026-03-20,AFC Bournemouth,90,False,Mason Mount replaces Amad Diallo.,0,0,5,1,0,1,1,0,-4,0,0
+EPL_2526,Carrick_2526,2026-04-13,Leeds United,70,False,Diogo Dalot replaces Noussair Mazraoui. | Bryan Mbeumo replaces Amad Diallo.,4,4,2,6,6,2,2,2,0,0,0
+EPL_2526,Carrick_2526,2026-04-18,Chelsea,80,False,Amad Diallo replaces Benjamin Sesko.,0,0,9,0,0,2,0,0,-7,0,0
+EPL_2526,Carrick_2526,2026-04-18,Chelsea,81,False,Mason Mount replaces Matheus Cunha.,0,0,9,0,0,2,0,0,-7,0,0
+EPL_2526,Carrick_2526,2026-04-18,Chelsea,87,True,Joshua Zirkzee replaces Bryan Mbeumo because of an injury.,0,0,7,0,0,0,0,0,-7,0,0
+EPL_2526,Carrick_2526,2026-04-27,Brentford,45,False,Noussair Mazraoui replaces Amad Diallo.,2,2,2,2,2,2,0,0,0,0,0
+EPL_2526,Carrick_2526,2026-04-27,Brentford,73,True,Leny Yoro replaces Luke Shaw because of an injury.,0,0,4,1,0,1,1,0,-3,0,1
+EPL_2526,Carrick_2526,2026-04-27,Brentford,74,False,Mason Mount replaces Bryan Mbeumo.,0,0,4,1,0,1,1,0,-3,0,1
+EPL_2526,Carrick_2526,2026-04-27,Brentford,88,False,Joshua Zirkzee replaces Benjamin Sesko.,1,0,1,0,0,1,-1,0,0,0,0
+EPL_2526,Carrick_2526,2026-05-03,Liverpool,45,True,Amad Diallo replaces Benjamin Sesko because of an injury.,1,1,1,5,5,3,4,4,2,0,2
+EPL_2526,Carrick_2526,2026-05-03,Liverpool,75,False,Patrick Dorgu replaces Bryan Mbeumo.,1,1,4,3,0,2,2,-1,-2,1,0
+EPL_2526,Carrick_2526,2026-05-03,Liverpool,87,False,Joshua Zirkzee replaces Matheus Cunha.,3,1,3,3,2,0,0,1,-3,0,0
+EPL_2526,Carrick_2526,2026-05-03,Liverpool,90,False,Leny Yoro replaces Bruno Fernandes.,2,0,2,2,2,0,0,2,-2,0,0
+EPL_2526,Carrick_2526,2026-05-09,Sunderland,65,False,Patrick Dorgu replaces Joshua Zirkzee.,2,1,2,1,0,1,-1,-1,-1,0,0
+EPL_2526,Carrick_2526,2026-05-09,Sunderland,75,False,Bryan Mbeumo replaces Amad Diallo.,0,0,3,1,0,2,1,0,-1,0,0
+EPL_2526,Carrick_2526,2026-05-17,Nottingham Forest,80,False,Joshua Zirkzee replaces Bryan Mbeumo. | Patrick Dorgu replaces Matheus Cunha.,5,5,3,8,4,2,3,-1,-1,0,0
+EPL_2526,Carrick_2526,2026-05-17,Nottingham Forest,81,False,Mason Mount replaces Casemiro.,5,5,3,8,4,2,3,-1,-1,0,0
+EPL_2526,Carrick_2526,2026-05-24,Brighton & Hove Albion,62,False,Shea Lacey replaces Patrick Dorgu.,6,5,2,0,0,2,-6,-5,0,0,0
+EPL_2526,Carrick_2526,2026-05-24,Brighton & Hove Albion,74,False,Joshua Zirkzee replaces Bryan Mbeumo. | Tyler Fletcher replaces Mason Mount. | Leny Yoro replaces Noussair Mazraoui.,1,1,3,1,0,3,0,-1,0,0,0
+EPL_2526,Carrick_2526,2026-05-24,Brighton & Hove Albion,82,False,Tyrell Malacia replaces Luke Shaw.,1,0,2,1,0,4,0,0,2,0,0
+EPL_2627,Carrick_2627,2026-08-22,Hull City,45,False,Marcus Rashford replaces Patrick Dorgu.,2,2,1,4,2,0,2,0,-1,0,0
+EPL_2627,Carrick_2627,2026-08-22,Hull City,67,False,Benjamin Sesko replaces Andrey Santos. | Kobbie Mainoo replaces Youri Tielemans.,3,2,1,3,3,2,0,1,1,0,0
+EPL_2627,Carrick_2627,2026-08-22,Hull City,80,False,Diogo Dalot replaces Noussair Mazraoui. | Shea Lacey replaces Matheus Cunha.,5,5,2,5,2,0,0,-3,-2,0,0
+EPL_2627,Carrick_2627,2026-08-30,Ipswich Town,73,False,Noussair Mazraoui replaces Luke Shaw.,7,5,0,6,3,0,-1,-2,0,1,0
+EPL_2627,Carrick_2627,2026-08-30,Ipswich Town,74,False,Leny Yoro replaces Diogo Dalot.,7,5,0,6,3,0,-1,-2,0,1,0
+EPL_2627,Carrick_2627,2026-08-30,Ipswich Town,80,False,Andrey Santos replaces Kobbie Mainoo. | Patrick Dorgu replaces Marcus Rashford. | Benjamin Sesko replaces Matheus Cunha.,7,4,0,4,2,2,-3,-2,2,1,1
+EPL_2627,Carrick_2627,2026-09-06,Everton,70,False,Patrick Dorgu replaces Marcus Rashford. | Benjamin Sesko replaces Matheus Cunha.,3,0,4,1,1,4,-2,1,0,0,1
+EPL_2627,Carrick_2627,2026-09-06,Everton,84,False,Andrey Santos replaces Kobbie Mainoo. | Leny Yoro replaces Diogo Dalot.,1,1,5,2,2,3,1,1,-2,1,1
+EPL_2627,Carrick_2627,2026-09-06,Everton,90,False,Noussair Mazraoui replaces Luke Shaw.,2,2,2,0,0,2,-2,-2,0,0,1
+UCL_2627,Carrick_2627,2026-09-10,Sabah FK,45,False,Mason Mount replaces Youri Tielemans.,5,4,2,1,1,1,-4,-3,-1,0,0
+UCL_2627,Carrick_2627,2026-09-10,Sabah FK,64,False,Joshua Zirkzee replaces Benjamin Sesko. | Andrey Santos replaces Kobbie Mainoo.,3,1,2,5,4,0,2,3,-2,1,0
+UCL_2627,Carrick_2627,2026-09-10,Sabah FK,72,False,Shea Lacey replaces Bryan Mbeumo. | Harry Amass replaces Patrick Dorgu.,6,3,1,2,2,1,-4,-1,0,0,0
+EPL_2627,Carrick_2627,2026-09-13,Manchester City,67,False,Benjamin Sesko replaces Youri Tielemans.,3,2,1,3,1,2,0,-1,1,0,0
+EPL_2627,Carrick_2627,2026-09-13,Manchester City,83,False,Joshua Zirkzee replaces Marcus Rashford.,3,1,2,3,2,0,0,1,-2,0,0
+EPL_2627,Carrick_2627,2026-09-20,Fulham,77,False,Joshua Zirkzee replaces Marcus Rashford.,7,3,2,6,3,0,-1,0,-2,1,0
+EPL_2627,Carrick_2627,2026-09-20,Fulham,80,False,Mason Mount replaces Kobbie Mainoo.,7,3,1,5,3,0,-2,0,-1,1,0
+EPL_2627,Carrick_2627,2026-09-20,Fulham,84,False,Patrick Dorgu replaces Luke Shaw.,6,2,1,4,3,0,-2,1,-1,1,0
+EPL_2627,Carrick_2627,2026-10-10,Tottenham Hotspur,59,False,Joshua Zirkzee replaces Amad Diallo. | Diogo Dalot replaces Leny Yoro. | Carlos Baleba replaces Youri Tielemans.,1,0,2,5,4,1,4,4,-1,1,0
+EPL_2627,Carrick_2627,2026-10-10,Tottenham Hotspur,90,False,Marcus Rashford replaces Matheus Cunha. | Ayden Heaven replaces Luke Shaw.,2,2,0,2,0,1,0,-2,1,0,1
+UCL_2627,Carrick_2627,2026-10-13,Atlético Madrid,66,False,Joshua Zirkzee replaces Youri Tielemans. | Mason Mount replaces Carlos Baleba. | Amad Diallo replaces Marcus Rashford.,1,1,3,2,0,2,1,-1,-1,0,1
+UCL_2627,Carrick_2627,2026-10-13,Atlético Madrid,80,False,Harry Maguire replaces Ayden Heaven. | Matheus Cunha replaces Bruno Fernandes.,2,0,3,2,1,0,0,1,-3,0,0
+EPL_2627,Carrick_2627,2026-10-18,Leeds United,45,False,Noussair Mazraoui replaces Lisandro Martínez.,2,2,3,1,0,4,-1,-2,1,0,1
+EPL_2627,Carrick_2627,2026-10-18,Leeds United,74,False,Mason Mount replaces Carlos Baleba.,4,1,2,4,2,0,0,1,-2,0,0
+EPL_2627,Carrick_2627,2026-10-18,Leeds United,84,False,Matheus Cunha replaces Youri Tielemans.,4,2,1,3,0,2,-1,-2,1,0,0
+UCL_2627,Carrick_2627,2026-10-21,Como,45,False,Amad Diallo replaces Matheus Cunha. | Carlos Baleba replaces Andrey Santos.,0,0,3,3,0,4,3,0,1,0,2
+UCL_2627,Carrick_2627,2026-10-21,Como,67,False,Joshua Zirkzee replaces Bruno Fernandes.,5,0,3,3,2,2,-2,2,-1,0,1
+UCL_2627,Carrick_2627,2026-10-21,Como,79,False,Harry Amass replaces Matthijs de Ligt.,2,0,2,2,1,0,0,1,-2,1,0
+UCL_2627,Carrick_2627,2026-10-21,Como,86,False,Shea Lacey replaces Bryan Mbeumo.,4,2,2,1,1,0,-3,-1,-2,1,0
+EPL_2627,Carrick_2627,2026-10-25,AFC Bournemouth,45,False,Matheus Cunha replaces Youri Tielemans.,1,1,2,3,1,2,2,0,0,0,0
+EPL_2627,Carrick_2627,2026-10-25,AFC Bournemouth,65,False,Lisandro Martínez replaces Ayden Heaven.,2,1,2,4,2,2,2,1,0,0,1
+EPL_2627,Carrick_2627,2026-10-25,AFC Bournemouth,72,False,Joshua Zirkzee replaces Carlos Baleba.,3,1,2,7,5,0,4,4,-2,0,0
+EPL_2627,Carrick_2627,2026-10-25,AFC Bournemouth,78,False,Shea Lacey replaces Amad Diallo.,4,2,2,8,3,0,4,1,-2,0,0
+EPL_2627,Carrick_2627,2026-10-31,Chelsea,58,False,Kobbie Mainoo replaces Carlos Baleba.,1,1,4,0,0,3,-1,-1,-1,0,1
+EPL_2627,Carrick_2627,2026-10-31,Chelsea,66,False,Mason Mount replaces Matheus Cunha. | Ayden Heaven replaces Andrey Santos.,0,0,2,0,0,4,0,0,2,0,0
+EPL_2627,Carrick_2627,2026-10-31,Chelsea,77,True,Joshua Zirkzee replaces Amad Diallo because of an injury.,0,0,3,3,0,6,3,0,3,0,0
+UCL_2627,Carrick_2627,2026-11-03,AS Roma,51,True,Youri Tielemans replaces Carlos Baleba because of an injury.,3,0,3,5,4,0,2,4,-3,1,0
+UCL_2627,Carrick_2627,2026-11-03,AS Roma,75,False,Lisandro Martínez replaces Ayden Heaven. | Shea Lacey replaces Amad Diallo.,4,4,0,4,2,0,0,-2,0,2,0
+UCL_2627,Carrick_2627,2026-11-03,AS Roma,88,True,Matthijs de Ligt replaces Harry Maguire because of an injury. | Mason Mount replaces Bruno Fernandes.,4,2,0,0,0,0,-4,-2,0,0,0
+EPL_2627,Carrick_2627,2026-11-08,Aston Villa,45,False,Ayden Heaven replaces Harry Maguire.,4,3,1,3,1,5,-1,-2,4,0,2
+EPL_2627,Carrick_2627,2026-11-08,Aston Villa,66,False,Mason Mount replaces Youri Tielemans. | Patrick Dorgu replaces Diogo Dalot. | Shea Lacey replaces Amad Diallo.,4,1,3,5,2,0,1,1,-3,0,0
+EPL_2627,Carrick_2627,2026-11-08,Aston Villa,83,False,Joshua Zirkzee replaces Bryan Mbeumo.,5,2,1,5,5,1,0,3,0,2,0
+EPL_2627,Pochettino_2627,2026-11-22,Liverpool,22,False,Harry Maguire replaces Bryan Mbeumo.,1,0,5,2,0,1,1,0,-4,0,0
+EPL_2627,Pochettino_2627,2026-11-22,Liverpool,45,False,Joshua Zirkzee replaces Matheus Cunha.,1,0,3,2,1,2,1,1,-1,0,0
+EPL_2627,Pochettino_2627,2026-11-22,Liverpool,65,False,Mason Mount replaces Youri Tielemans. | Noussair Mazraoui replaces Patrick Dorgu.,2,1,4,2,1,6,0,0,2,0,1
+EPL_2627,Pochettino_2627,2026-11-22,Liverpool,87,False,Andrey Santos replaces Kobbie Mainoo.,2,1,6,2,2,2,0,1,-4,0,0
+UCL_2627,Pochettino_2627,2026-11-25,Sporting CP,64,False,Patrick Dorgu replaces Joshua Zirkzee. | Diogo Dalot replaces Noussair Mazraoui.,3,0,2,1,1,0,-2,1,-2,0,0
+UCL_2627,Pochettino_2627,2026-11-25,Sporting CP,77,True,Shea Lacey replaces Amad Diallo because of an injury.,1,1,0,1,0,3,0,-1,3,1,1
+UCL_2627,Pochettino_2627,2026-11-25,Sporting CP,90,False,Mason Mount replaces Bryan Mbeumo. | Andrey Santos replaces Bruno Fernandes.,1,0,2,0,0,1,-1,0,-1,0,0
+EPL_2627,Pochettino_2627,2026-11-28,Brentford,45,False,Luke Shaw replaces Lisandro Martínez. | Bryan Mbeumo replaces Amad Diallo.,4,1,1,4,1,2,0,0,1,0,0
+EPL_2627,Pochettino_2627,2026-11-28,Brentford,63,False,Matheus Cunha replaces Joshua Zirkzee.,4,1,2,4,3,1,0,2,-1,0,0
+EPL_2627,Pochettino_2627,2026-11-28,Brentford,70,False,Shea Lacey replaces Patrick Dorgu.,3,1,2,5,4,3,2,3,1,0,1
+EPL_2627,Pochettino_2627,2026-11-28,Brentford,83,False,Mason Mount replaces Youri Tielemans.,6,4,3,3,2,1,-3,-2,-2,0,1
+EPL_2627,Pochettino_2627,2026-12-02,Newcastle United,45,False,Bryan Mbeumo replaces Patrick Dorgu.,2,1,1,3,2,4,1,1,3,0,0
+EPL_2627,Pochettino_2627,2026-12-02,Newcastle United,61,False,Matheus Cunha replaces Amad Diallo.,3,2,4,3,1,1,0,-1,-3,0,0
+EPL_2627,Pochettino_2627,2026-12-02,Newcastle United,75,False,Diogo Dalot replaces Lisandro Martínez. | Andrey Santos replaces Youri Tielemans.,5,2,1,1,1,3,-4,-1,2,1,1
+EPL_2627,Pochettino_2627,2026-12-02,Newcastle United,81,False,Ayden Heaven replaces Matthijs de Ligt.,1,0,2,1,1,2,0,1,0,1,1
+EPL_2627,Pochettino_2627,2026-12-05,Coventry City,4,True,Matthijs de Ligt replaces Leny Yoro because of an injury.,2,1,0,6,6,0,4,5,0,2,0
+EPL_2627,Pochettino_2627,2026-12-05,Coventry City,45,False,Ayden Heaven replaces Luke Shaw.,2,1,2,4,2,2,2,1,0,0,1
+EPL_2627,Pochettino_2627,2026-12-05,Coventry City,69,False,Patrick Dorgu replaces Matheus Cunha.,2,1,3,4,2,2,2,1,-1,0,0
+EPL_2627,Pochettino_2627,2026-12-05,Coventry City,76,True,Joshua Zirkzee replaces Bryan Mbeumo. | Noussair Mazraoui replaces Harry Maguire because of an injury.,4,2,3,3,2,2,-1,0,-1,0,0

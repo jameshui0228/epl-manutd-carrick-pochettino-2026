@@ -1,0 +1,12 @@
+# Raw Football Manager save files & database dumps (excluded per EULA)
+*.fm
+*fm27*.parquet
+*fm27*.csv
+data_raw/
+raw_espn*/
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

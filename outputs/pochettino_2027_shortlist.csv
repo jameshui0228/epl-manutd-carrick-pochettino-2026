@@ -1,0 +1,21 @@
+name,age,club,tm_val_eur,fit_score,role
+Calvin Bassey,26,풀럼,28000000.0,15.52,LB_Specialist
+Tyrick Mitchell,26,크리스탈 팰리스,25000000.0,15.26,LB_Specialist
+Tino Livramento,23,뉴캐슬 유나이티드,45000000.0,14.88,LB_Specialist
+Alphonso Davies,25,FC 바이에른 뮌헨,45000000.0,14.84,LB_Specialist
+Nathaniel Brown,23,FC 바이에른 뮌헨,50000000.0,14.8,LB_Specialist
+Aurélien Tchouaméni,26,레알 마드리드,70000000.0,16.32,DM_PressCover
+Boubacar Kamara,26,아스톤 빌라,50000000.0,16.12,DM_PressCover
+Kaishu Sano,25,1. FSV 마인츠 05,40000000.0,16.1,DM_PressCover
+Manu Koné,25,아소차치오네 스포르티바 로마,60000000.0,15.7,DM_PressCover
+Nicolas Seiwald,25,RB 라이프치히,25000000.0,15.66,DM_PressCover
+Gonçalo Ramos,25,카샤비트 밀라노,50000000.0,15.24,ST_PressTarget
+Rasmus Højlund,23,파르테노페,60000000.0,15.04,ST_PressTarget
+Carlos Espí,20,레알 마드리드,40000000.0,14.72,ST_PressTarget
+Troy Parrott,24,레알 히스팔리스,20000000.0,14.52,ST_PressTarget
+Maximilian Beier,23,보루시아 도르트문트,35000000.0,14.46,ST_PressTarget
+Antonín Kinský,23,토트넘 핫스퍼,18000000.0,15.11,GK_Sweeper
+Jonas Urbig,22,FC 바이에른 뮌헨,18000000.0,14.98,GK_Sweeper
+Maarten Vandevoordt,24,RB 라이프치히,15000000.0,14.75,GK_Sweeper
+Bart Verbruggen,23,브라이튼 앤 호브 알비온,40000000.0,14.59,GK_Sweeper
+Mile Svilar,26,아소차치오네 스포르티바 로마,35000000.0,14.55,GK_Sweeper
