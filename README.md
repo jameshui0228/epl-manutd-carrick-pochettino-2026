@@ -1,5 +1,5 @@
-# From 3rd to 19th: Manchester United 2025/26–2026/27 Regime & Collapse Study
-### 12-Coach Qualitative Dissection (Carrick–Holland vs. Pochettino–Pérez), 57-Match 90-Minute Micro-Analysis & 10,000x Statistical Inference
+# 33.7% Relegation Risk (61.4% With Injuries): How Manchester United Became Real Relegation Candidates
+### Carrick's Top-0.52% Bubble, the £155M Summer Window Hole, 12-Coach Culture Clash & 57-Match 90-Minute Breakdown
 
 [한국어 README 보기](README.ko.md) · [KU-SDA Magazine Feature (Korean Markdown)](ku_sda_manutd_carrick_pochettino_2026.md) · [Print PDF (13p)](ku_sda_manutd_carrick_pochettino_2026.pdf)
 
