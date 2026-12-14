@@ -1,7 +1,7 @@
 # 33.7% Relegation Risk (61.4% With Injuries): How Manchester United Became Real Relegation Candidates
 ### Carrick's Top-0.52% Bubble, the £155M Summer Window Hole, 12-Coach Culture Clash & 57-Match 90-Minute Breakdown
 
-[한국어 README 보기](README.ko.md) · [KU-SDA Magazine Feature (Korean Markdown)](ku_sda_manutd_carrick_pochettino_2026.md) · [Print PDF (13p)](ku_sda_manutd_carrick_pochettino_2026.pdf)
+[한국어 README 보기](README.ko.md) · [KU-SDA Magazine Feature (Korean Markdown)](ku_sda_manutd_carrick_pochettino_2026.md) · [Print PDF (13p)](ku_sda_manutd_carrick_pochettino_2026.pdf) · [Series Part 2 (Dec 14 Pochettino Sack Verdict)](https://github.com/jameshui0228/epl-manutd-pochettino-verdict-2026)
 
 ---
 
